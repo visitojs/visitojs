@@ -95,7 +95,7 @@
     "es-check": "9.8.1",
     "playwright": "1.63.0",
     "rollup": "4.68.2",
-    "terser": "5.51.2",
+    "terser": "5.51.3",
     "typescript": "5.9.3"
   }
 }
