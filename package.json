@@ -92,10 +92,10 @@
     }
   },
   "devDependencies": {
-    "es-check": "9.8.1",
+    "es-check": "9.9.2",
     "playwright": "1.63.0",
     "rollup": "4.68.2",
-    "terser": "5.51.2",
+    "terser": "5.51.4",
     "typescript": "5.9.3"
   }
 }
